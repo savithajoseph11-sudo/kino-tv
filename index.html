@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Сеанс</title>
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e1c;color:white;font-family:"Helvetica Neue",Arial,sans-serif}
+main{max-width:168vh;margin:auto;padding:6vh 5vw 3vh}
+header,footer,section,a{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:9vh;margin-bottom:6vh}h1{font-size:5.6vh;letter-spacing:-.22vh;margin:0;display:flex;align-items:center}
+h1 svg{width:6.6vh;margin-right:1.4vh}time{font-size:3.5vh;font-weight:500;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+section{flex-wrap:wrap;margin:0 -1.5vh}
+a{width:31.333%;height:28vh;margin:1.5vh 1%;border-radius:2.3vh;justify-content:center;flex-direction:column;text-decoration:none;color:#fff;position:relative;outline:none;overflow:hidden;transition:transform .15s;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+a:before{content:"";position:absolute;top:-50%;left:36%;width:115%;height:190%;border:2vh solid rgba(255,255,255,.045);border-radius:46%;transform:rotate(32deg);box-shadow:0 0 0 3vh rgba(255,255,255,.045),0 0 0 6vh rgba(255,255,255,.04),0 0 0 9vh rgba(255,255,255,.035)}
+a:focus{box-shadow:0 0 0 .48vh #090e1c,0 0 0 1.05vh white;transform:scale(1.035);z-index:1}
+a svg{height:10vh;width:13vh;margin-bottom:1.8vh}
+b{font-size:3.65vh;letter-spacing:-.035em}
+small{position:absolute;left:2.2vh;top:1.7vh;font-size:2.45vh;opacity:.85}
+a:nth-child(1){background:linear-gradient(135deg,#4020aa,#9552e5)}
+a:nth-child(2){background:linear-gradient(135deg,#9e2234,#f06433)}
+a:nth-child(3){background:linear-gradient(135deg,#1041a6,#147ace)}
+a:nth-child(4){background:linear-gradient(135deg,#00605e,#099a83)}
+a:nth-child(5){background:linear-gradient(135deg,#7c205d,#ce3772)}
+a:nth-child(6){background:linear-gradient(135deg,#27375c,#466395)}
+footer{margin-top:4.8vh;color:#c1cbe0;font-size:2.55vh}
+strong{font-weight:500;color:white}
+@media(max-aspect-ratio:6/5){main{padding:5vw}header{margin-bottom:3vh}a{width:46%;margin:1.3vh 2%;height:21vh}b{font-size:4.2vw}a svg{height:7vh}footer{font-size:3.5vw;flex-direction:column;gap:1em}section{margin:0}}
+@media(prefers-reduced-motion:reduce){a{transition:none}}
+</style>
+</head>
+<body><main>
+<header><h1><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#6a96ff" d="M2 9l36 23L2 55z"/><path fill="#72efe1" d="M22 2l42 30-42 30V49l24-17-24-17z"/></svg>Сеанс</h1><time></time></header>
+<section aria-label="Приложения">
+<a href="https://noobygains.github.io/stremio-vidaa-tv/" data-tip="Фильмы и сериалы · Вход по QR-коду">
+<small>1</small><svg viewBox="0 0 100 80"><path fill="#d8baff" d="M10 40L50 0 90 40 50 80Z"/><path fill="white" d="M10 40L50 0 50 80Z"/><path fill="#6b36c6" d="M41 22L69 40 41 58Z"/></svg><b>Stremio</b></a>
+<a href="http://lampa.mx/" data-tip="Каталог фильмов и сериалов">
+<small>2</small><svg viewBox="0 0 100 80" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"><path d="M39 53C39 43 26 40 26 26A24 23 0 0 1 74 26C74 40 61 43 61 53Z M40 64h20M46 75h8"/><path d="M44 23L58 31 44 39Z" fill="white" stroke-width="3"/></svg><b>Lampa</b></a>
+<a href="https://msx.benzac.de/" data-tip="Медиаплеер · Настройка своего портала">
+<small>3</small><svg viewBox="0 0 100 80" fill="none" stroke="white" stroke-width="9" stroke-linejoin="round"><path d="M5 65V15L24 40 43 15V65 M58 15L94 65M94 15L58 65"/></svg><b>Media Station X</b></a>
+<a href="https://msx.benzac.de/?start=menu:https://wals09.github.io/msx/mooviestile/menu_ms.json" data-tip="Портал приложений через Media Station X">
+<small>4</small><svg viewBox="0 0 100 80" fill="white"><rect x="14" y="4" width="31" height="31" rx="7"/><rect x="55" y="4" width="31" height="31" rx="7" opacity=".65"/><rect x="14" y="45" width="31" height="31" rx="7" opacity=".65"/><path d="M61 44L88 60 61 76Z"/></svg><b>W.A.L.S</b></a>
+<a href="https://ottp.eu.org/f/" data-tip="Телевидение · Нужен источник каналов">
+<small>5</small><svg viewBox="0 0 100 80" fill="none" stroke="white" stroke-width="6"><circle cx="50" cy="40" r="35"/><path d="M42 25L65 40 42 55Z" fill="white" stroke-linejoin="round"/></svg><b>OTT-play FOSS</b></a>
+<a href="https://m3u-ip.tv/lg/" data-tip="IPTV · Нужен плейлист M3U">
+<small>6</small><svg viewBox="0 0 100 80" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"><rect x="7" y="7" width="86" height="53" rx="9"/><path d="M33 74h34M50 60v14M29 30v9M43 22v25M57 27v15M71 31v7"/></svg><b>M3U IPTV</b></a>
+</section>
+<footer><strong id="tip" aria-live="polite"></strong><span>Стрелки · OK открыть · 1–6 быстрый запуск</span></footer>
+</main>
+<script>
+(function(){
+ var links=document.links,idx=0,tip=document.getElementById('tip');
+ function clock(){var d=new Date();document.querySelector('time').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
+ function select(i){idx=i;tip.textContent=links[i].getAttribute('data-tip');try{localStorage.setItem('lastApp',String(i))}catch(e){}}
+ function focusAt(i){links[i].focus();select(i)}
+ function restore(){var i=0;try{i=Number(localStorage.getItem('lastApp'))}catch(e){}focusAt(links[i]?i:0)}
+ for(var i=0;i<links.length;i++)(function(n){
+   links[n].onfocus=function(){select(n)};
+   links[n].onmouseenter=function(){focusAt(n)};
+   links[n].onclick=function(){select(n)};
+ })(i);
+ document.onkeydown=function(e){
+   var k=e.keyCode,cols=window.innerWidth/window.innerHeight<=1.2?2:3;
+   if(k>=96&&k<=105)k-=48;
+   if(k===13||k===23||e.key==='Enter'||(k>=49&&k<=54)){
+     e.preventDefault();if(!e.repeat){if(k>=49&&k<=54)focusAt(k-49);links[idx].click()}return;
+   }
+   if(k<37||k>40)return;
+   e.preventDefault();
+   var delta=k===37?-1:k===39?1:k===38?-cols:cols;
+   focusAt((idx+delta+links.length)%links.length);
+ };
+ window.onpageshow=restore;restore();clock();setInterval(clock,10000);
+})();
+</script></body></html>
