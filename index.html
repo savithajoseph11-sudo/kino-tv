@@ -26,7 +26,12 @@ a:nth-child(3){background:linear-gradient(135deg,#1041a6,#147ace)}
 a:nth-child(4){background:linear-gradient(135deg,#00605e,#099a83)}
 a:nth-child(5){background:linear-gradient(135deg,#7c205d,#ce3772)}
 a:nth-child(6){background:linear-gradient(135deg,#27375c,#466395)}
-footer{margin-top:4.8vh;color:#c1cbe0;font-size:2.55vh}
+footer{margin-top:3.5vh;color:#c1cbe0;font-size:2.55vh}
+.keys{display:flex;align-items:center;justify-content:space-between;width:74%;margin:3.6vh auto 0;font-size:2.65vh;font-weight:bold}
+.keys span{display:flex;align-items:center}
+.keys span:before{content:"";display:inline-block;width:3.7vh;height:2vh;border-radius:.7vh;margin-right:1.1vh;box-shadow:inset 0 2px 2px #ffffff55}
+.red:before{background:#ff514c}.green:before{background:#63dc49}.yellow:before{background:#ffcf32}.blue:before{background:#27acff}
+@media(max-aspect-ratio:6/5){.keys{width:100%;flex-wrap:wrap;font-size:3.2vw}.keys span{width:50%;margin-bottom:1vh}}
 strong{font-weight:500;color:white}
 @media(max-aspect-ratio:6/5){main{padding:5vw}header{margin-bottom:3vh}a{width:46%;margin:1.3vh 2%;height:21vh}b{font-size:4.2vw}a svg{height:7vh}footer{font-size:3.5vw;flex-direction:column;gap:1em}section{margin:0}}
 @media(prefers-reduced-motion:reduce){a{transition:none}}
@@ -49,6 +54,7 @@ strong{font-weight:500;color:white}
 <small>6</small><svg viewBox="0 0 100 80" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"><rect x="7" y="7" width="86" height="53" rx="9"/><path d="M33 74h34M50 60v14M29 30v9M43 22v25M57 27v15M71 31v7"/></svg><b>M3U IPTV</b></a>
 </section>
 <footer><strong id="tip" aria-live="polite"></strong><span>Стрелки · OK открыть · 1–6 быстрый запуск</span></footer>
+<div class="keys" aria-label="Цветные кнопки пульта"><span class="red" aria-label="Красная — Lampa">Lampa</span><span class="green" aria-label="Зелёная — W.A.L.S">W.A.L.S</span><span class="yellow" aria-label="Жёлтая — MSX">MSX</span><span class="blue" aria-label="Синяя — Stremio">Stremio</span></div>
 </main>
 <script>
 (function(){
@@ -64,6 +70,7 @@ strong{font-weight:500;color:white}
  })(i);
  document.onkeydown=function(e){
    var k=e.keyCode,cols=window.innerWidth/window.innerHeight<=1.2?2:3;
+   if(k>=403&&k<=406)k=[50,52,51,49][k-403];
    if(k>=96&&k<=105)k-=48;
    if(k===13||k===23||e.key==='Enter'||(k>=49&&k<=54)){
      e.preventDefault();if(!e.repeat){if(k>=49&&k<=54)focusAt(k-49);links[idx].click()}return;
